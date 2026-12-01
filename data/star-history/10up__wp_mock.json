@@ -1,6 +1,6 @@
 {
   "github": "10up/wp_mock",
-  "collected_at": "2026-11-01T06:12:16Z",
+  "collected_at": "2026-12-01T06:16:12Z",
   "weekly": [
     {
       "week_start": "2013-03-24",
@@ -2052,7 +2052,7 @@
     },
     {
       "week_start": "2023-01-15",
-      "stars": 5
+      "stars": 4
     },
     {
       "week_start": "2023-01-22",
@@ -2212,7 +2212,7 @@
     },
     {
       "week_start": "2023-10-22",
-      "stars": 1
+      "stars": 0
     },
     {
       "week_start": "2023-10-29",
@@ -2840,6 +2840,26 @@
     },
     {
       "week_start": "2026-10-25",
+      "stars": 0
+    },
+    {
+      "week_start": "2026-11-01",
+      "stars": 0
+    },
+    {
+      "week_start": "2026-11-08",
+      "stars": 0
+    },
+    {
+      "week_start": "2026-11-15",
+      "stars": 0
+    },
+    {
+      "week_start": "2026-11-22",
+      "stars": 0
+    },
+    {
+      "week_start": "2026-11-29",
       "stars": 0
     }
   ]

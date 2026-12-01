@@ -1,6 +1,6 @@
 {
   "github": "10up/action-wordpress-plugin-asset-update",
-  "collected_at": "2026-11-01T06:10:51Z",
+  "collected_at": "2026-12-01T06:14:40Z",
   "weekly": [
     {
       "week_start": "2019-08-18",
@@ -1504,6 +1504,26 @@
     },
     {
       "week_start": "2026-10-25",
+      "stars": 0
+    },
+    {
+      "week_start": "2026-11-01",
+      "stars": 0
+    },
+    {
+      "week_start": "2026-11-08",
+      "stars": 0
+    },
+    {
+      "week_start": "2026-11-15",
+      "stars": 0
+    },
+    {
+      "week_start": "2026-11-22",
+      "stars": 0
+    },
+    {
+      "week_start": "2026-11-29",
       "stars": 0
     }
   ]

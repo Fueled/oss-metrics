@@ -1,6 +1,6 @@
 {
   "github": "10up/cypress-wp-utils",
-  "collected_at": "2026-11-01T06:09:55Z",
+  "collected_at": "2026-12-01T06:13:39Z",
   "weekly": [
     {
       "week_start": "2022-02-20",
@@ -980,6 +980,26 @@
     },
     {
       "week_start": "2026-10-25",
+      "stars": 0
+    },
+    {
+      "week_start": "2026-11-01",
+      "stars": 0
+    },
+    {
+      "week_start": "2026-11-08",
+      "stars": 0
+    },
+    {
+      "week_start": "2026-11-15",
+      "stars": 0
+    },
+    {
+      "week_start": "2026-11-22",
+      "stars": 0
+    },
+    {
+      "week_start": "2026-11-29",
       "stars": 0
     }
   ]

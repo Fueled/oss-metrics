@@ -1,6 +1,6 @@
 {
   "github": "10up/actions-wordpress",
-  "collected_at": "2026-11-01T06:10:42Z",
+  "collected_at": "2026-12-01T06:14:29Z",
   "weekly": [
     {
       "week_start": "2019-01-13",
@@ -1628,6 +1628,26 @@
     },
     {
       "week_start": "2026-10-25",
+      "stars": 0
+    },
+    {
+      "week_start": "2026-11-01",
+      "stars": 0
+    },
+    {
+      "week_start": "2026-11-08",
+      "stars": 1
+    },
+    {
+      "week_start": "2026-11-15",
+      "stars": 0
+    },
+    {
+      "week_start": "2026-11-22",
+      "stars": 0
+    },
+    {
+      "week_start": "2026-11-29",
       "stars": 0
     }
   ]

@@ -1,6 +1,6 @@
 {
   "github": "10up/ElasticPress",
-  "collected_at": "2026-11-01T06:10:16Z",
+  "collected_at": "2026-12-01T06:14:03Z",
   "weekly": [
     {
       "week_start": "2014-06-08",
@@ -788,7 +788,7 @@
     },
     {
       "week_start": "2018-03-11",
-      "stars": 7
+      "stars": 6
     },
     {
       "week_start": "2018-03-18",
@@ -1472,7 +1472,7 @@
     },
     {
       "week_start": "2021-06-20",
-      "stars": 2
+      "stars": 1
     },
     {
       "week_start": "2021-06-27",
@@ -2452,7 +2452,7 @@
     },
     {
       "week_start": "2026-03-01",
-      "stars": 3
+      "stars": 2
     },
     {
       "week_start": "2026-03-08",
@@ -2576,7 +2576,7 @@
     },
     {
       "week_start": "2026-10-04",
-      "stars": 1
+      "stars": 0
     },
     {
       "week_start": "2026-10-11",
@@ -2588,6 +2588,26 @@
     },
     {
       "week_start": "2026-10-25",
+      "stars": 0
+    },
+    {
+      "week_start": "2026-11-01",
+      "stars": 0
+    },
+    {
+      "week_start": "2026-11-08",
+      "stars": 2
+    },
+    {
+      "week_start": "2026-11-15",
+      "stars": 0
+    },
+    {
+      "week_start": "2026-11-22",
+      "stars": 0
+    },
+    {
+      "week_start": "2026-11-29",
       "stars": 0
     }
   ]

@@ -1,6 +1,6 @@
 {
   "github": "10up/safe-redirect-manager",
-  "collected_at": "2026-11-01T06:11:37Z",
+  "collected_at": "2026-12-01T06:15:31Z",
   "weekly": [
     {
       "week_start": "2012-08-19",
@@ -2964,6 +2964,26 @@
     },
     {
       "week_start": "2026-10-25",
+      "stars": 0
+    },
+    {
+      "week_start": "2026-11-01",
+      "stars": 0
+    },
+    {
+      "week_start": "2026-11-08",
+      "stars": 0
+    },
+    {
+      "week_start": "2026-11-15",
+      "stars": 0
+    },
+    {
+      "week_start": "2026-11-22",
+      "stars": 0
+    },
+    {
+      "week_start": "2026-11-29",
       "stars": 0
     }
   ]
