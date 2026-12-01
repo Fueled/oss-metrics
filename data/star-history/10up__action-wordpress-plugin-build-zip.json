@@ -1,6 +1,6 @@
 {
   "github": "10up/action-wordpress-plugin-build-zip",
-  "collected_at": "2026-11-01T06:10:48Z",
+  "collected_at": "2026-12-01T06:14:36Z",
   "weekly": [
     {
       "week_start": "2022-11-27",
@@ -820,6 +820,26 @@
     },
     {
       "week_start": "2026-10-25",
+      "stars": 0
+    },
+    {
+      "week_start": "2026-11-01",
+      "stars": 0
+    },
+    {
+      "week_start": "2026-11-08",
+      "stars": 0
+    },
+    {
+      "week_start": "2026-11-15",
+      "stars": 0
+    },
+    {
+      "week_start": "2026-11-22",
+      "stars": 0
+    },
+    {
+      "week_start": "2026-11-29",
       "stars": 0
     }
   ]

@@ -1,6 +1,6 @@
 {
   "github": "10up/classifai",
-  "collected_at": "2026-11-01T06:09:49Z",
+  "collected_at": "2026-12-01T06:13:32Z",
   "weekly": [
     {
       "week_start": "2018-06-17",
@@ -1208,7 +1208,7 @@
     },
     {
       "week_start": "2024-03-24",
-      "stars": 2
+      "stars": 1
     },
     {
       "week_start": "2024-03-31",
@@ -1749,6 +1749,26 @@
     {
       "week_start": "2026-10-25",
       "stars": 1
+    },
+    {
+      "week_start": "2026-11-01",
+      "stars": 0
+    },
+    {
+      "week_start": "2026-11-08",
+      "stars": 0
+    },
+    {
+      "week_start": "2026-11-15",
+      "stars": 0
+    },
+    {
+      "week_start": "2026-11-22",
+      "stars": 0
+    },
+    {
+      "week_start": "2026-11-29",
+      "stars": 0
     }
   ]
 }

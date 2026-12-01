@@ -1,6 +1,6 @@
 {
   "github": "10up/localwp-agent-tools",
-  "collected_at": "2026-11-01T06:11:15Z",
+  "collected_at": "2026-12-01T06:15:07Z",
   "weekly": [
     {
       "week_start": "2026-03-08",
@@ -137,6 +137,26 @@
     {
       "week_start": "2026-10-25",
       "stars": 1
+    },
+    {
+      "week_start": "2026-11-01",
+      "stars": 1
+    },
+    {
+      "week_start": "2026-11-08",
+      "stars": 1
+    },
+    {
+      "week_start": "2026-11-15",
+      "stars": 0
+    },
+    {
+      "week_start": "2026-11-22",
+      "stars": 1
+    },
+    {
+      "week_start": "2026-11-29",
+      "stars": 0
     }
   ]
 }

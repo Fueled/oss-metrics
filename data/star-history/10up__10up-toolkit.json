@@ -1,6 +1,6 @@
 {
   "github": "10up/10up-toolkit",
-  "collected_at": "2026-11-01T06:12:01Z",
+  "collected_at": "2026-12-01T06:15:54Z",
   "weekly": [
     {
       "week_start": "2020-11-08",
@@ -1248,6 +1248,26 @@
     },
     {
       "week_start": "2026-10-25",
+      "stars": 0
+    },
+    {
+      "week_start": "2026-11-01",
+      "stars": 1
+    },
+    {
+      "week_start": "2026-11-08",
+      "stars": 0
+    },
+    {
+      "week_start": "2026-11-15",
+      "stars": 0
+    },
+    {
+      "week_start": "2026-11-22",
+      "stars": 0
+    },
+    {
+      "week_start": "2026-11-29",
       "stars": 0
     }
   ]
