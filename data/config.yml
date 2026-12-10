@@ -1,4 +1,9 @@
 repos:
+  - github: "10up/10up-experience"
+    label: "10up Experience"
+    wordpress_slug: null
+    npm_slug: null
+
   - github: "10up/ads-txt"
     label: "Ads.txt Manager"
     wordpress_slug: "ads-txt"
