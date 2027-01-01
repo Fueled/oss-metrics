@@ -1,6 +1,6 @@
 {
   "github": "10up/publisher-media-kit",
-  "collected_at": "2026-12-01T06:15:19Z",
+  "collected_at": "2027-01-01T06:11:46Z",
   "weekly": [
     {
       "week_start": "2021-09-19",
@@ -1088,6 +1088,22 @@
     },
     {
       "week_start": "2026-11-29",
+      "stars": 0
+    },
+    {
+      "week_start": "2026-12-06",
+      "stars": 0
+    },
+    {
+      "week_start": "2026-12-13",
+      "stars": 0
+    },
+    {
+      "week_start": "2026-12-20",
+      "stars": 0
+    },
+    {
+      "week_start": "2026-12-27",
       "stars": 0
     }
   ]

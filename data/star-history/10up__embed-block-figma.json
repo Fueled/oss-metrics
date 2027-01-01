@@ -1,6 +1,6 @@
 {
   "github": "10up/embed-block-figma",
-  "collected_at": "2026-12-01T06:14:09Z",
+  "collected_at": "2027-01-01T06:10:33Z",
   "weekly": [
     {
       "week_start": "2024-03-10",
@@ -573,6 +573,22 @@
     {
       "week_start": "2026-11-29",
       "stars": 0
+    },
+    {
+      "week_start": "2026-12-06",
+      "stars": 0
+    },
+    {
+      "week_start": "2026-12-13",
+      "stars": 0
+    },
+    {
+      "week_start": "2026-12-20",
+      "stars": 0
+    },
+    {
+      "week_start": "2026-12-27",
+      "stars": 1
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "github": "10up/block-components",
-  "collected_at": "2026-12-01T06:13:27Z",
+  "collected_at": "2027-01-01T06:09:49Z",
   "weekly": [
     {
       "week_start": "2021-01-10",
@@ -1232,6 +1232,22 @@
     },
     {
       "week_start": "2026-11-29",
+      "stars": 0
+    },
+    {
+      "week_start": "2026-12-06",
+      "stars": 1
+    },
+    {
+      "week_start": "2026-12-13",
+      "stars": 0
+    },
+    {
+      "week_start": "2026-12-20",
+      "stars": 0
+    },
+    {
+      "week_start": "2026-12-27",
       "stars": 0
     }
   ]

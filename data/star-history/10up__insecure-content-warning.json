@@ -1,6 +1,6 @@
 {
   "github": "10up/insecure-content-warning",
-  "collected_at": "2026-12-01T06:15:01Z",
+  "collected_at": "2027-01-01T06:11:27Z",
   "weekly": [
     {
       "week_start": "2017-07-09",
@@ -1965,6 +1965,22 @@
     {
       "week_start": "2026-11-29",
       "stars": 0
+    },
+    {
+      "week_start": "2026-12-06",
+      "stars": 0
+    },
+    {
+      "week_start": "2026-12-13",
+      "stars": 0
+    },
+    {
+      "week_start": "2026-12-20",
+      "stars": 0
+    },
+    {
+      "week_start": "2026-12-27",
+      "stars": 1
     }
   ]
 }

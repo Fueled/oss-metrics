@@ -1,6 +1,6 @@
 {
   "github": "10up/Open-Source-Best-Practices",
-  "collected_at": "2026-12-01T06:15:16Z",
+  "collected_at": "2027-01-01T06:11:43Z",
   "weekly": [
     {
       "week_start": "2019-08-04",
@@ -1533,6 +1533,22 @@
     {
       "week_start": "2026-11-29",
       "stars": 0
+    },
+    {
+      "week_start": "2026-12-06",
+      "stars": 0
+    },
+    {
+      "week_start": "2026-12-13",
+      "stars": 0
+    },
+    {
+      "week_start": "2026-12-20",
+      "stars": 0
+    },
+    {
+      "week_start": "2026-12-27",
+      "stars": 1
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "github": "10up/Engineering-Best-Practices",
-  "collected_at": "2026-12-01T06:14:14Z",
+  "collected_at": "2027-01-01T06:10:39Z",
   "weekly": [
     {
       "week_start": "2014-09-14",
@@ -2553,6 +2553,22 @@
     {
       "week_start": "2026-11-29",
       "stars": 0
+    },
+    {
+      "week_start": "2026-12-06",
+      "stars": 1
+    },
+    {
+      "week_start": "2026-12-13",
+      "stars": 0
+    },
+    {
+      "week_start": "2026-12-20",
+      "stars": 0
+    },
+    {
+      "week_start": "2026-12-27",
+      "stars": 1
     }
   ]
 }

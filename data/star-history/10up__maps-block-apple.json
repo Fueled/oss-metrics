@@ -1,6 +1,6 @@
 {
   "github": "10up/maps-block-apple",
-  "collected_at": "2026-12-01T06:13:20Z",
+  "collected_at": "2027-01-01T06:09:42Z",
   "weekly": [
     {
       "week_start": "2018-06-17",
@@ -1769,6 +1769,22 @@
     {
       "week_start": "2026-11-29",
       "stars": 0
+    },
+    {
+      "week_start": "2026-12-06",
+      "stars": 0
+    },
+    {
+      "week_start": "2026-12-13",
+      "stars": 0
+    },
+    {
+      "week_start": "2026-12-20",
+      "stars": 0
+    },
+    {
+      "week_start": "2026-12-27",
+      "stars": 1
     }
   ]
 }

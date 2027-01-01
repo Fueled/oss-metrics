@@ -1,6 +1,6 @@
 {
   "github": "Fueled/ai-provider-for-ollama",
-  "collected_at": "2026-12-01T06:13:11Z",
+  "collected_at": "2027-01-01T06:09:33Z",
   "weekly": [
     {
       "week_start": "2026-02-22",
@@ -164,6 +164,22 @@
     },
     {
       "week_start": "2026-11-29",
+      "stars": 0
+    },
+    {
+      "week_start": "2026-12-06",
+      "stars": 0
+    },
+    {
+      "week_start": "2026-12-13",
+      "stars": 0
+    },
+    {
+      "week_start": "2026-12-20",
+      "stars": 0
+    },
+    {
+      "week_start": "2026-12-27",
       "stars": 0
     }
   ]

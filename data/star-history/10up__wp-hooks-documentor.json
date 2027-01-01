@@ -1,6 +1,6 @@
 {
   "github": "10up/wp-hooks-documentor",
-  "collected_at": "2026-12-01T06:16:05Z",
+  "collected_at": "2027-01-01T06:12:36Z",
   "weekly": [
     {
       "week_start": "2025-07-06",
@@ -297,6 +297,22 @@
     {
       "week_start": "2026-11-29",
       "stars": 0
+    },
+    {
+      "week_start": "2026-12-06",
+      "stars": 0
+    },
+    {
+      "week_start": "2026-12-13",
+      "stars": 0
+    },
+    {
+      "week_start": "2026-12-20",
+      "stars": 0
+    },
+    {
+      "week_start": "2026-12-27",
+      "stars": 1
     }
   ]
 }

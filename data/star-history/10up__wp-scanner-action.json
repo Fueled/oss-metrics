@@ -1,6 +1,6 @@
 {
   "github": "10up/wp-scanner-action",
-  "collected_at": "2026-12-01T06:14:49Z",
+  "collected_at": "2027-01-01T06:11:15Z",
   "weekly": [
     {
       "week_start": "2024-07-14",
@@ -500,6 +500,22 @@
     },
     {
       "week_start": "2026-11-29",
+      "stars": 0
+    },
+    {
+      "week_start": "2026-12-06",
+      "stars": 1
+    },
+    {
+      "week_start": "2026-12-13",
+      "stars": 1
+    },
+    {
+      "week_start": "2026-12-20",
+      "stars": 0
+    },
+    {
+      "week_start": "2026-12-27",
       "stars": 0
     }
   ]

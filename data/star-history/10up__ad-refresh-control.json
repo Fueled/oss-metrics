@@ -1,6 +1,6 @@
 {
   "github": "10up/Ad-Refresh-Control",
-  "collected_at": "2026-12-01T06:13:09Z",
+  "collected_at": "2027-01-01T06:09:31Z",
   "weekly": [
     {
       "week_start": "2020-05-24",
@@ -1365,6 +1365,22 @@
     {
       "week_start": "2026-11-29",
       "stars": 0
+    },
+    {
+      "week_start": "2026-12-06",
+      "stars": 0
+    },
+    {
+      "week_start": "2026-12-13",
+      "stars": 0
+    },
+    {
+      "week_start": "2026-12-20",
+      "stars": 0
+    },
+    {
+      "week_start": "2026-12-27",
+      "stars": 1
     }
   ]
 }
