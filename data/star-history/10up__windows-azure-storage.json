@@ -1,6 +1,6 @@
 {
   "github": "10up/windows-azure-storage",
-  "collected_at": "2026-12-01T06:15:12Z",
+  "collected_at": "2027-01-01T06:11:39Z",
   "weekly": [
     {
       "week_start": "2016-01-31",
@@ -2265,6 +2265,22 @@
     {
       "week_start": "2026-11-29",
       "stars": 0
+    },
+    {
+      "week_start": "2026-12-06",
+      "stars": 0
+    },
+    {
+      "week_start": "2026-12-13",
+      "stars": 0
+    },
+    {
+      "week_start": "2026-12-20",
+      "stars": 0
+    },
+    {
+      "week_start": "2026-12-27",
+      "stars": 1
     }
   ]
 }

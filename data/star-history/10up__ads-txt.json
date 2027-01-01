@@ -1,6 +1,6 @@
 {
   "github": "10up/ads-txt",
-  "collected_at": "2026-12-01T06:13:05Z",
+  "collected_at": "2027-01-01T06:09:27Z",
   "weekly": [
     {
       "week_start": "2017-12-03",
@@ -1272,7 +1272,7 @@
     },
     {
       "week_start": "2023-12-31",
-      "stars": 1
+      "stars": 0
     },
     {
       "week_start": "2024-01-07",
@@ -1880,6 +1880,22 @@
     },
     {
       "week_start": "2026-11-29",
+      "stars": 1
+    },
+    {
+      "week_start": "2026-12-06",
+      "stars": 0
+    },
+    {
+      "week_start": "2026-12-13",
+      "stars": 0
+    },
+    {
+      "week_start": "2026-12-20",
+      "stars": 0
+    },
+    {
+      "week_start": "2026-12-27",
       "stars": 1
     }
   ]

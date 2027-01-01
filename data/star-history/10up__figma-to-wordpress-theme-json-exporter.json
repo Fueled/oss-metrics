@@ -1,6 +1,6 @@
 {
   "github": "10up/figma-to-wordpress-theme-json-exporter",
-  "collected_at": "2026-12-01T06:14:20Z",
+  "collected_at": "2027-01-01T06:10:45Z",
   "weekly": [
     {
       "week_start": "2025-02-23",
@@ -240,7 +240,7 @@
     },
     {
       "week_start": "2026-04-12",
-      "stars": 2
+      "stars": 1
     },
     {
       "week_start": "2026-04-19",
@@ -372,6 +372,22 @@
     },
     {
       "week_start": "2026-11-29",
+      "stars": 0
+    },
+    {
+      "week_start": "2026-12-06",
+      "stars": 0
+    },
+    {
+      "week_start": "2026-12-13",
+      "stars": 0
+    },
+    {
+      "week_start": "2026-12-20",
+      "stars": 0
+    },
+    {
+      "week_start": "2026-12-27",
       "stars": 0
     }
   ]

@@ -1,6 +1,6 @@
 {
   "github": "10up/simple-page-ordering",
-  "collected_at": "2026-12-01T06:15:45Z",
+  "collected_at": "2027-01-01T06:12:15Z",
   "weekly": [
     {
       "week_start": "2017-12-10",
@@ -1877,6 +1877,22 @@
     {
       "week_start": "2026-11-29",
       "stars": 0
+    },
+    {
+      "week_start": "2026-12-06",
+      "stars": 0
+    },
+    {
+      "week_start": "2026-12-13",
+      "stars": 0
+    },
+    {
+      "week_start": "2026-12-20",
+      "stars": 0
+    },
+    {
+      "week_start": "2026-12-27",
+      "stars": 2
     }
   ]
 }

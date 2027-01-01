@@ -1,6 +1,6 @@
 {
   "github": "10up/distributor",
-  "collected_at": "2026-12-01T06:13:51Z",
+  "collected_at": "2027-01-01T06:10:15Z",
   "weekly": [
     {
       "week_start": "2016-07-24",
@@ -1364,7 +1364,7 @@
     },
     {
       "week_start": "2023-01-29",
-      "stars": 2
+      "stars": 1
     },
     {
       "week_start": "2023-02-05",
@@ -2132,7 +2132,7 @@
     },
     {
       "week_start": "2026-10-04",
-      "stars": 1
+      "stars": 0
     },
     {
       "week_start": "2026-10-11",
@@ -2164,6 +2164,22 @@
     },
     {
       "week_start": "2026-11-29",
+      "stars": 0
+    },
+    {
+      "week_start": "2026-12-06",
+      "stars": 1
+    },
+    {
+      "week_start": "2026-12-13",
+      "stars": 0
+    },
+    {
+      "week_start": "2026-12-20",
+      "stars": 2
+    },
+    {
+      "week_start": "2026-12-27",
       "stars": 0
     }
   ]

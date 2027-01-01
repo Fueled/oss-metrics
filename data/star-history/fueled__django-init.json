@@ -1,6 +1,6 @@
 {
   "github": "Fueled/django-init",
-  "collected_at": "2026-12-01T06:13:46Z",
+  "collected_at": "2027-01-01T06:10:09Z",
   "weekly": [
     {
       "week_start": "2014-03-02",
@@ -1820,7 +1820,7 @@
     },
     {
       "week_start": "2022-11-13",
-      "stars": 1
+      "stars": 0
     },
     {
       "week_start": "2022-11-20",
@@ -2632,7 +2632,7 @@
     },
     {
       "week_start": "2026-10-04",
-      "stars": 1
+      "stars": 0
     },
     {
       "week_start": "2026-10-11",
@@ -2664,6 +2664,22 @@
     },
     {
       "week_start": "2026-11-29",
+      "stars": 0
+    },
+    {
+      "week_start": "2026-12-06",
+      "stars": 0
+    },
+    {
+      "week_start": "2026-12-13",
+      "stars": 0
+    },
+    {
+      "week_start": "2026-12-20",
+      "stars": 0
+    },
+    {
+      "week_start": "2026-12-27",
       "stars": 0
     }
   ]

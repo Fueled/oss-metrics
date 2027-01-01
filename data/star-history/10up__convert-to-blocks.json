@@ -1,6 +1,6 @@
 {
   "github": "10up/convert-to-blocks",
-  "collected_at": "2026-12-01T06:13:36Z",
+  "collected_at": "2027-01-01T06:09:59Z",
   "weekly": [
     {
       "week_start": "2020-09-13",
@@ -1301,6 +1301,22 @@
     {
       "week_start": "2026-11-29",
       "stars": 0
+    },
+    {
+      "week_start": "2026-12-06",
+      "stars": 0
+    },
+    {
+      "week_start": "2026-12-13",
+      "stars": 0
+    },
+    {
+      "week_start": "2026-12-20",
+      "stars": 0
+    },
+    {
+      "week_start": "2026-12-27",
+      "stars": 1
     }
   ]
 }

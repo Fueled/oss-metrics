@@ -1,6 +1,6 @@
 {
   "github": "10up/10up-experience",
-  "collected_at": "2026-12-10T19:13:26Z",
+  "collected_at": "2027-01-01T06:09:22Z",
   "weekly": [
     {
       "week_start": "2018-01-14",
@@ -1860,6 +1860,18 @@
     },
     {
       "week_start": "2026-12-06",
+      "stars": 0
+    },
+    {
+      "week_start": "2026-12-13",
+      "stars": 1
+    },
+    {
+      "week_start": "2026-12-20",
+      "stars": 0
+    },
+    {
+      "week_start": "2026-12-27",
       "stars": 0
     }
   ]

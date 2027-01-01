@@ -1,6 +1,6 @@
 {
   "github": "Fueled/typescript-standards",
-  "collected_at": "2026-12-01T06:15:57Z",
+  "collected_at": "2027-01-01T06:12:28Z",
   "weekly": [
     {
       "week_start": "2023-07-23",
@@ -704,6 +704,22 @@
     },
     {
       "week_start": "2026-11-29",
+      "stars": 0
+    },
+    {
+      "week_start": "2026-12-06",
+      "stars": 0
+    },
+    {
+      "week_start": "2026-12-13",
+      "stars": 0
+    },
+    {
+      "week_start": "2026-12-20",
+      "stars": 0
+    },
+    {
+      "week_start": "2026-12-27",
       "stars": 0
     }
   ]
